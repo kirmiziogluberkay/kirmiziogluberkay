@@ -16,7 +16,6 @@ I graduated with a degree in civil engineering from METU. After graduation, I wo
 **Languages & Courses:**
 <div>
   <img src="https://cdn.icon-icons.com/icons2/1508/PNG/512/python_104451.png" title="Python" alt="Python" width="40" height="40"/>&nbsp;
-  <img src="https://www.sap.com/dam/application/shared/logos/sap-logo-svg.svg/sap-logo-svg.svg" title="SAP" alt="SAP" width="55" height="55"/>&nbsp;
 </div>
 
 
