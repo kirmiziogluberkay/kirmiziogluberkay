@@ -1,0 +1,16 @@
+# Berkay Kirmizioglu
+
+> Developer and Information Technology in the Built Environment (ITBE) student at the Technical University of Munich (TUM), based in Munich, Germany. Builds lightweight, local-first native macOS apps and developer utilities for AI workflows.
+
+## Projects
+
+- [Usage (`ai-usage`)](https://github.com/kirmiziogluberkay/ai-usage): single-file native macOS menu bar application (Swift, AppKit, WebKit) that monitors remaining Claude (5-hour, weekly, Limit Resets) and Gemini (Antigravity `agy` CLI, Gemini Web, or Gemini CLI) quotas in real time. Zero external dependencies, zero Keychain access, and no telemetry. MIT license.
+
+## Focus & Skills
+
+Swift, AppKit, WebKit, macOS menu bar utilities, Python, AI workflow tooling.
+
+## Contact
+
+- GitHub: https://github.com/kirmiziogluberkay
+- LinkedIn: https://www.linkedin.com/in/kirmiziogluberkay/
