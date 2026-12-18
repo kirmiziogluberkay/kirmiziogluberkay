@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
-  <img alt="Berkay Kirmizioglu — Munich, TUM ITBE — Building lightweight native macOS tools and AI utilities" src="./assets/banner-light.png" width="828">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.gif">
+  <img alt="Berkay Kirmizioglu — Munich, TUM ITBE — Building lightweight native macOS tools and AI utilities" src="./assets/banner-light.gif" width="828">
 </picture>
 
 Information Technology in the Built Environment (ITBE) student at TUM, based in Munich.\
